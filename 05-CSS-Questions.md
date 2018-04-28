@@ -1,12 +1,12 @@
 ## Table of Contents
 
   1. [First Principals](#first-principals)
-    1. [Behavioral Questions](#behavioral-questions)
-  1. [HTML Questions](#html-questions)
-  1. [CSS Questions](#css-questions)
+  1. [Behavioral Questions](#behavioral-quiz)
+  1. [HTML Questions](#html-quiz)
+  1. [CSS Questions](#css-quiz)
 
 
-#### CSS Questions:
+#### CSS Quiz:
 
 * What is the difference between classes and IDs in CSS?
 * What's the difference between "resetting" and "normalizing" CSS? Which would you choose, and why?
