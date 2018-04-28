@@ -1,6 +1,6 @@
 ## Table of Contents
 
-  1. [General Questions](#general-questions)
+  1. [First Principals](#first-principals)
     1. [Behavioral Questions](#behavioral-questions)
   1. [HTML Questions](#html-questions)
   1. [CSS Questions](#css-questions)
@@ -41,3 +41,4 @@
 * How is responsive design different from adaptive design?
 * Have you ever worked with retina graphics? If so, when and what techniques did you use?
 * Is there any reason you'd want to use `translate()` instead of *absolute positioning*, or vice-versa? And why?
+#### First Principals
