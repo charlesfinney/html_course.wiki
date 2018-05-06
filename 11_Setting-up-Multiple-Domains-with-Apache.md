@@ -36,6 +36,6 @@ For instance, for our sites, we're going to make two directories like this:
   
 $`sudo mkdir -p /var/www/example.com/public_html`  
 and  
-$`sudo mkdir -p /var/www/<span style="color:red">test.com</span>/public_html`  
+$`sudo mkdir -p /var/www/\<span style="color:red">test.com\</span>/public_html`  
   
 The portions in red represent the domain names that we are wanting to serve from our VPS.  
