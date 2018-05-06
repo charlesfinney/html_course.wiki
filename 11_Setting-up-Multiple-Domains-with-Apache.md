@@ -1,4 +1,8 @@
 # Setting up Multiple Domains with Apache
+following youtube walk-through   
+[![[5/8] Setting up Multiple Domains with Apache](http://img.youtube.com/vi/T4mAy5ILVE8/0.jpg)](http://www.youtube.com/watch?v=T4mAy5ILVE8)  
+https://youtu.be/T4mAy5ILVE8  
+  
 login etc  
   
   first lets apt-get update, dist-upgrade, autoremove, autoclean in a single sudo command  
