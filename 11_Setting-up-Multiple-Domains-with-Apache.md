@@ -5,7 +5,8 @@ login etc
   
 `sudo apt-get update && sudo apt-get dist-upgrade && sudo apt-get autoremove && sudo apt-get autoclean`  
   or more through from  
-https://ubuntu-mate.community/t/automating-apt-get-update-upgrade-dist-upgrade-autoremove/770
+https://ubuntu-mate.community/t/automating-apt-get-update-upgrade-dist-upgrade-autoremove/770  
+  
 `sup () {`  
 	`sudo apt-get update -y;`  
 	`sudo apt-get upgrade -y;`  
@@ -20,3 +21,16 @@ next install tree app, to display a tree directory of our entire server
 `finney@PneumaToken ~ % sudo apt install tree`  
   
 ![tree app](https://github.com/charlesfinney/html_course/blob/master/tree_app.png)
+## Step One — Create the Directory Structure
+The first step that we are going to take is to make a directory structure that will hold the site data that we will be serving to visitors.  
+  
+Our document root (the top-level directory that Apache looks at to find content to serve) will be set to individual directories under the /var/www directory. We will create a directory here for both of the virtual hosts we plan on making.  
+  
+Within each of these directories, we will create a public_html folder that will hold our actual files. This gives us some flexibility in our hosting.  
+  
+For instance, for our sites, we're going to make our directories like this:  
+  
+`sudo mkdir -p /var/www/example.com/public_html`  
+`sudo mkdir -p /var/www/test.com/public_html`  
+  
+The portions in red represent the domain names that we are wanting to serve from our VPS.  
