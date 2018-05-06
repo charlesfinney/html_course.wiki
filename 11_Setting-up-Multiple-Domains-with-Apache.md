@@ -39,4 +39,4 @@ and
 $`sudo mkdir -p /var/www/<span style="color:red">test.com</span>/public_html`  
   
 The portions in red represent the domain names that we are wanting to serve from our VPS.  
-/play crickets
+Roses are \textcolor{red}{red}, violets are \textcolor{blue}{blue}
