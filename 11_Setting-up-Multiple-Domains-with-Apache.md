@@ -28,9 +28,10 @@ Our document root (the top-level directory that Apache looks at to find content 
   
 Within each of these directories, we will create a public_html folder that will hold our actual files. This gives us some flexibility in our hosting.  
   
-For instance, for our sites, we're going to make our directories like this:  
+For instance, for our sites, we're going to make two directories like this:  
   
-`sudo mkdir -p /var/www/example.com/public_html`  
-`sudo mkdir -p /var/www/test.com/public_html`  
+$`sudo mkdir -p /var/www/example.com/public_html`  
+and  
+$`sudo mkdir -p /var/www/test.com/public_html`  
   
 The portions in red represent the domain names that we are wanting to serve from our VPS.  
