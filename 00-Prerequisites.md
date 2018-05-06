@@ -43,3 +43,5 @@ finney@PneumaToken ~/grokking_courses/grokking_html/docs/assets
 ## install html Editor Adam  
 
 [HTML editor Atom instruction manual](https://flight-manual.atom.io/)
+  
+[Atom cheatsheet](https://devhints.io/atom)
